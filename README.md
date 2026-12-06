@@ -12,8 +12,8 @@ Ward-Beck Systems sub-assembly SA14-273. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-273 - SA14-273 10X1 STEREO SELECTOR ASSEMBLY`
-- `14-273A - AP93001`
+- [14-273 - SA14-273 10X1 STEREO SELECTOR ASSEMBLY](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-273%20-%20SA14-273%2010X1%20STEREO%20SELECTOR%20ASSEMBLY/)
+- [14-273A - AP93001](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-273A%20-%20AP93001/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
